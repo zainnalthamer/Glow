@@ -1,0 +1,979 @@
+/*-------------------------GENERAL STYLES--------------------------------*/
+
+/*Declaring variable for colors*/
+:root {
+  --light-pink-1: #feebe8;
+  --light-pink-2: #f3d6d3;
+  --light-pink-3: #fee4e1;
+  --light-gray: #fcfcfc;
+  --dark-gray: #858b97;
+  --blue: #abb4c4;
+  --light-blue: #d1d8df;
+}
+
+/*styles apply to all elements*/
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  transition: all 0.2 ease;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 1em;
+  scroll-padding-top: 6rem;
+}
+
+/*Style to remove scrollbar*/
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/*General style for paragraphs*/
+p {
+  line-height: 2em;
+  word-spacing: 0.43em;
+}
+
+/*General style for sections*/
+section {
+  padding: 2em 9%;
+}
+
+/*These classes are used to set the background-colors*/
+.pink {
+  background-color: rgba(243, 214, 211, 0.3);
+}
+
+.blue {
+  background-color: rgba(209, 216, 223, 0.34);
+}
+
+.gray {
+  background-color: rgba(133, 139, 151, 0.1);
+}
+
+/*General styles for links hover*/
+a:hover {
+  color: var(--dark-gray);
+  cursor: pointer;
+}
+
+/*General style for pages header */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30vh;
+}
+
+.page-header-title {
+  text-transform: uppercase;
+  font-size: 2.5em;
+}
+
+/*General Styles for titles*/
+.title {
+  font-family: "Nunito Sans", Arial, Helvetica, sans-serif;
+  font-size: 1.5em;
+  text-align: center;
+  margin-top: 0.8em;
+  margin-bottom: 0.3em;
+  font-weight: bold;
+}
+
+/*General styles for sub-titles*/
+.sub-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.2em;
+  margin-bottom: 0.5em;
+  font-weight: 300;
+  color: var(--dark-gray);
+  text-align: center;
+  word-spacing: 0.43em;
+  line-height: 1.6em;
+}
+
+/*General styles for glow references*/
+.reference {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  margin-top: 1.3em;
+  margin-bottom: 0.6em;
+  font-size: 1.5em;
+  text-transform: uppercase;
+}
+
+.reference .reference-link {
+  padding: 1.3em 4em;
+  border-top-right-radius: 2em;
+  border-bottom-right-radius: 2em;
+}
+
+/*General styles for buttons and their states (hover, focus, active)*/
+.btn {
+  border: none;
+  outline: none;
+  display: block;
+  font-size: 1.2em;
+  text-transform: uppercase;
+  background-color: var(--blue);
+  padding: 0.5em 1.5em;
+  border-radius: 1em;
+  margin-top: 1em;
+  text-align: center;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+}
+
+.btn:hover,
+.btn:focus,
+.btn:active {
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
+  background-color: rgba(171, 180, 196, 0.8);
+}
+
+/*Styling for parts that exist in all pages: Notification banner, header, and footer*/
+
+/*Styling for notification banner---------------*/
+.notification-banner {
+  background-color: var(--light-pink-1);
+  width: 100%;
+  font-size: 1.2em;
+  text-align: center;
+  padding: 0.8em 0;
+  text-transform: uppercase;
+  top: 0;
+  right: 0;
+  left: 0;
+}
+
+/*Styling for header--------------------*/
+header {
+  padding: 1em 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  top: 1;
+  right: 0;
+  left: 0;
+}
+
+header .logo,
+.footer .logo {
+  font-size: 2.2em;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: bold;
+}
+
+header .navbar a {
+  font-size: 1.17em;
+  padding: 0 1.5rem;
+  color: #000;
+}
+
+header .navbar a:hover {
+  background-color: rgba(209, 216, 223, 0.3);
+  border-radius: 1em;
+}
+
+header .navbar a.active {
+  background-color: rgba(209, 216, 223, 0.7);
+  border-radius: 1em;
+}
+
+header .registration-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header .registration-link a {
+  font-size: 1.2em;
+  margin-left: 0.9em;
+}
+
+header .registration-link img {
+  height: 2em;
+  width: 2em;
+}
+
+header .registration-link .register {
+  font-size: 1.2em;
+  align-items: center;
+}
+
+/*Styling for back to top arrow-------------*/
+#scroll-to-top {
+  display: none;
+  position: fixed;
+  right: 0.3em;
+  bottom: 2em;
+  padding: 0em;
+  background-color: var(--light-blue);
+  padding: 0 0.3em;
+  border-radius: 0.1em;
+  font-size: 2em;
+  cursor: pointer;
+  transition: all 0.5s ease 0;
+}
+#scroll-to-top.show {
+  display: block;
+}
+#scroll-to-top:hover {
+  color: #fff;
+  background-color: #abb4c4;
+}
+
+/*Styling for footer--------------------*/
+.footer {
+  margin: 2em;
+  margin-top: 0.3em;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.2em;
+}
+
+.footer .footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1em;
+}
+
+.footer .footer-content .navbar a {
+  margin-right: 1.8em;
+}
+
+.footer .footer-content .social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer .footer-content .social .logo {
+  margin-right: 0.7em;
+  font-size: 2em;
+}
+
+.footer .footer-content .social img {
+  width: 2em;
+  height: 2em;
+  margin-right: 0.4em;
+}
+
+.footer .copyright {
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/*----------------------------END OF GENERAL STYLES----------------------------*/
+
+/*----------Home page styles-----------*/
+.home {
+  display: flex;
+  align-items: center;
+  min-height: 50vh;
+  background: url(./images/home/main-img.jpeg) no-repeat;
+  background-size: cover;
+  background-position: 25% 75%;
+}
+
+.home .main-img {
+  max-width: 50em;
+}
+
+.home .brand-name {
+  font-size: 2.7em;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  text-transform: uppercase;
+}
+
+.home .brand-name span {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 5em;
+  text-transform: capitalize;
+}
+
+/*Discover section-----------------*/
+.discover {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.discover .title a {
+  border-radius: 1em;
+  padding: 0 0.6em;
+}
+
+.discover-images {
+  display: flex;
+}
+
+.discover-images img {
+  margin-left: 1em;
+  margin-bottom: 1em;
+}
+
+.discover-img-left img {
+  height: 75vh;
+  width: 30vw;
+}
+
+.discover-img-right-top {
+  display: flex;
+}
+
+.discover-img-right-top img {
+  height: 40vh;
+  width: 18vw;
+}
+
+.discover-img-bottom {
+  height: 33vh;
+  width: 37vw;
+}
+
+/*Popular section-----------------*/
+.popular .gallery-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.popular .gallery-wrap .popular-gallery {
+  display: flex;
+  width: 70vw;
+  overflow-x: scroll;
+}
+
+.popular .gallery-wrap #back-btn,
+.popular .gallery-wrap #next-btn {
+  font-size: 3.5em;
+  cursor: pointer;
+  color: var(--blue);
+}
+
+.popular .gallery-wrap .popular-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.popular .gallery-wrap .popular-gallery div {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-gap: 2em;
+  padding: 1em;
+  flex: none;
+  align-items: center;
+}
+
+.popular .gallery-wrap .popular-gallery div img {
+  width: 100%;
+  filter: grayscale(70%);
+}
+
+.popular .gallery-wrap .popular-gallery div img:hover {
+  filter: grayscale(0);
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+/*Brands section-------------------*/
+
+.featured-brands .brand-logo div {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto auto auto auto auto auto;
+  grid-gap: 2em;
+  padding: 1em;
+  flex: none;
+  align-items: center;
+}
+
+.featured-brands .brand-logo div img {
+  width: 100%;
+  filter: grayscale(70%);
+  padding: 1em;
+  border-radius: 2em;
+}
+
+/*Making of section-------------------*/
+.making-of {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/*Icons section----------------------*/
+.icon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  padding: 3.5em 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon .icons-img {
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  padding: 4em 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: 1 1 25em;
+}
+
+.icon .icons-img img {
+  height: 7em;
+  width: 7em;
+  color: black;
+  margin-right: 0.6em;
+}
+
+.icon .icons-img .icon-info h3 {
+  font-size: 1.4em;
+}
+
+.icon .icons-img .icon-info .sub-title {
+  font-size: 1.3em;
+}
+
+/*Our Story and help section*/
+.our-story-help {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.our-story-help .our-story-help-content .title {
+  margin-top: 1.4em;
+}
+
+.our-story-help .our-story-help-image {
+  position: relative;
+}
+
+.our-story-help .our-story-image img {
+  max-width: 75%;
+}
+
+/*Register section-------------------*/
+
+.registeration {
+  width: 100vw;
+  padding-left: 0;
+  padding-right: 0;
+  display: flex;
+}
+
+.registeration .register-img {
+  opacity: 0.7;
+  width: 30%;
+}
+
+.registeration .register-img img {
+  width: 100%;
+  height: 100%;
+}
+
+.registeration .register-content {
+  overflow: hidden;
+  width: 70%;
+}
+
+.registeration .register-content .title {
+  margin-top: 2em;
+}
+
+.registeration .register-content .form {
+  padding: 2em;
+}
+
+.registeration .register-content .form .form-control {
+  margin-bottom: 2em;
+  position: relative;
+}
+
+.registeration .register-content .form .form-control label {
+  display: inline-block;
+  margin-bottom: 0.5em;
+}
+
+.registeration .register-content .form .form-control input {
+  width: 100%;
+  display: block;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+  font-size: 1.2em;
+  border-radius: 0.5em;
+  padding: 0.4em;
+  border: 0.1em solid rgba(209, 216, 223, 0.5);
+}
+
+.registeration .register-content .form .form-control input:focus {
+  outline: 0;
+  border-color: var(--blue);
+}
+
+.registeration .register-content .form .form-control.success input {
+  border-color: rgb(130, 173, 130);
+}
+
+.registeration .register-content .form .form-control.error input {
+  border-color: rgb(236, 123, 123);
+}
+
+.registeration .register-content .form .form-control.error small {
+  visibility: visible;
+}
+
+.registeration .register-content .form .form-control small {
+  color: rgb(236, 123, 123);
+  position: absolute;
+  left: 0;
+  visibility: hidden;
+}
+
+.registeration .register-content .form .btn {
+  background-color: rgba(171, 180, 196, 0.7);
+  display: block;
+  padding: 0.5em 0;
+  width: 100%;
+}
+
+.registeration .register-content .form .btn:hover {
+  background-color: rgba(171, 180, 196, 0.5);
+}
+
+.success-submission #success-message {
+  color: var(--dark-gray);
+  visibility: hidden;
+}
+
+.form #submit-btn {
+  margin-top: 2.5em;
+  padding: 1em;
+}
+
+/*---------------Home Page Styles End------------------*/
+
+/*----------Products page styles-----------*/
+
+.products-header {
+  background: url("./images/products/products-banner.png") no-repeat;
+  background-size: cover;
+  background-position: 35% 65%;
+}
+
+.products {
+  margin: auto;
+  padding: 2em 0em;
+  width: 80vw;
+  justify-content: center;
+}
+
+.products .brand {
+  display: flex;
+  margin: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.products .hr {
+  width: 40em;
+  background-color: black;
+  height: 0.3em;
+  height: 0.12em;
+}
+
+.products .brand .brand-name {
+  font-size: 1.7em;
+  font-weight: bold;
+  text-align: center;
+  margin-right: 0.5em;
+  margin-left: 0.5em;
+}
+
+.products .text {
+  float: left;
+  clear: left;
+}
+
+.products .arrowblock:after {
+  color: var(--light-pink-1);
+  border-right: 20px solid;
+  border-top: 20px solid transparent;
+  border-bottom: 20px solid transparent;
+  display: inline-block;
+  content: "";
+  position: absolute;
+  left: -20px;
+  float: right;
+}
+.products .arrowblock {
+  background: var(--light-pink-1);
+  height: 40px;
+  display: inline-block;
+  position: relative;
+  float: right;
+}
+.products .arrowtext {
+  color: black;
+  background: var(--light-pink-1);
+  font-weight: bold;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  line-height: 40px;
+}
+
+.products .td {
+  border: 0.1em solid black;
+  border-collapse: collapse;
+  padding: 0.5em;
+  width: 20%;
+  height: 30%;
+}
+
+.products .img-products {
+  width: 12em;
+  height: 12em;
+  display: block;
+  margin: auto;
+}
+
+.products .table-products {
+  border-spacing: 4em;
+  table-layout: fixed;
+  margin: auto;
+}
+
+/*----------Products page styles ends-----------*/
+
+/*----------Brands page styles-----------*/
+
+/*---------Brands page banner*/
+.brands-header {
+  background: url("./images/brands/brands-pic.png") no-repeat;
+  background-size: cover;
+  background-position: 75% 25%;
+}
+
+/*--------About brands*/
+
+.about-brands {
+  font-weight: 300;
+  text-align: center;
+  width: 95vw;
+  margin: auto;
+  font-size: 1.4em;
+  padding: 0.8em 9%;
+}
+
+.about-brands p {
+  line-height: 1.8em;
+}
+
+/*---------Available brands, brands-container,brands-logo-box */
+.available-brands {
+  padding-top: 0.6em;
+}
+.brands-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28em, 1fr));
+  gap: 3.2em;
+}
+
+.brands-container .brands-logo-box {
+  padding: 2.5em 1.8em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brands-container .brands-logo-box a img {
+  height: 10vh;
+  width: 13vw;
+}
+/*----------Brands page styles end-----------*/
+
+/*----------Help center page styles-----------*/
+
+/*Help Center Banner------------------*/
+.help-center-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30vh;
+  background: url("./images/help-center/help-center-banner.png") no-repeat;
+  background-size: cover;
+  background-position: 65% 35%;
+}
+
+/*Frequently asked questions section*/
+.frequently-asked-questions {
+  min-height: 95vh;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 0 auto;
+  margin-bottom: 7em;
+}
+
+.frequently-asked-questions h1 {
+  font-size: 2em;
+  margin: 2em 0;
+  padding: 0.8em 8em;
+}
+
+.frequently-asked-questions .question-container {
+  max-width: 70em;
+  min-width: 70em;
+  margin-top: 2em;
+  padding-bottom: 1em;
+  cursor: pointer;
+  border-bottom: 0.1em solid var(--dark-gray);
+}
+
+.frequently-asked-questions .question-container.active svg {
+  transform: rotate(180deg);
+}
+
+.frequently-asked-questions .question-container .question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.frequently-asked-questions .question-container .question h3 {
+  font-size: 1.7em;
+}
+
+.frequently-asked-questions .question-container .question svg {
+  width: 3em;
+  height: 2.6em;
+  transition: transform 0.5s ease-in;
+}
+
+.frequently-asked-questions .question-container .question svg path {
+  stroke-linecap: round;
+  stroke-width: 7;
+  stroke: #fff;
+}
+
+.frequently-asked-questions .question-container .answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 1s ease;
+}
+
+.frequently-asked-questions .question-container .answer p {
+  padding-top: 1em;
+  font-size: 1.35em;
+  line-height: 2.6em;
+}
+
+.frequently-asked-questions .question-container .answer p span {
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 0.2em 1em;
+  border-radius: 1em;
+}
+
+.frequently-asked-questions .question-container.active .answer {
+  max-height: 100vh;
+}
+
+/*--------------Help center page styles ends--------------*/
+
+/*-------------Making of (mockups) page styles----------------------*/
+
+/*Making of header------------------*/
+.making-of-header {
+  background: url("./images/making-of/making-of-banner.png") no-repeat;
+  background-size: cover;
+}
+
+/*mockup-paragraph, pages-mockup,  pages-mockup-1, mockups-colors, and mockups-description sections -----------*/
+
+.mockups-colors {
+  padding: 0;
+}
+
+.mockups-colors div,
+.mockup-paragrapgh,
+.mockups-description {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 0.8em;
+  margin-top: 0.8em;
+  padding: 0.6em;
+}
+
+.mockups-colors div p,
+.mockup-paragrapgh,
+.mockups-description p {
+  font-size: 1.5em;
+  margin-right: 2.5em;
+  margin-left: 2.5em;
+  padding: 0.4em 0;
+}
+
+.mockup-paragrapgh span {
+  font-weight: bold;
+  color: #000;
+  font-size: 1.3em;
+}
+
+.mockups-colors,
+.color-description {
+  display: flex;
+  justify-content: center;
+  flex-flow: row wrap;
+  padding: 0.6em 0.5em;
+}
+
+.color-description {
+  justify-content: center;
+  flex-flow: row wrap;
+  padding: 0;
+}
+
+.mockups-colors .color-description .color-box {
+  flex: 1;
+  border: 0.1em solid var(--dark-gray);
+  margin: 1.1em;
+}
+
+.mockups-colors .color-description .color-box .color-content div {
+  width: 8em;
+  height: 8em;
+  margin: auto;
+  margin-bottom: 2em;
+  border-radius: 5em;
+}
+
+.mockups-colors .color-description .color-box .color-content .gray {
+  background-color: var(--dark-gray);
+}
+
+.mockups-colors .color-description .color-box .color-content .blue {
+  background-color: var(--blue);
+}
+
+.mockups-colors .color-description .color-box .color-content .pink {
+  background-color: var(--light-pink-2);
+}
+
+.mockups-colors div,
+.mockups-colors div p {
+  padding: 0;
+}
+
+.pages-mockup,
+.pages-mockup-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 1.5em 0em;
+}
+
+.pages-mockup div,
+.pages-mockup div span,
+.pages-mockup-1 div,
+.pages-mockup-1 div span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pages-mockup div {
+  width: 32vw;
+  height: 90vh;
+}
+
+.pages-mockup div span,
+.pages-mockup-1 div span {
+  background-color: rgba(171, 180, 196, 0.27);
+  margin: 0;
+  padding: 1em;
+  font-size: 2em;
+}
+
+.pages-mockup div img,
+.pages-mockup-1 div img {
+  border: 0.1em solid var(--dark-gray);
+}
+
+.pages-mockup div img {
+  width: 32vw;
+  height: 90vh;
+}
+
+.pages-mockup-1 div img {
+  width: 26vw;
+  height: 85vh;
+}
+
+.pages-mockup div span {
+  width: 32vw;
+  height: 90vh;
+}
+.pages-mockup-1 div span {
+  width: 26vw;
+  height: 85vh;
+}
+
+/*-------------Making of (mockups) page styles end----------------------*/
+
+/*---------------Our Story Page Styles-------------------------*/
+
+/*Our Story page banner-------------*/
+.our-story-header {
+  background: url("./images/our-story/our-story-banner.png") no-repeat;
+  background-size: cover;
+  background-position: 75% 25%;
+}
+
+.our-story-description {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2.5em;
+  padding: 2em 6em;
+}
+
+.our-story-description p {
+  font-size: 2em;
+  margin: 1.2em;
+}
+
+.our-story-description .our-story-picture-right img,
+.our-story-description .our-story-picture-left img {
+  width: 25em;
+  border-radius: 2em;
+  height: 70vh;
+}
+
+.our-story-description {
+  padding: 0.2em 3.1em;
+  margin: 1.8em 0;
+}
+
+.our-story-description img {
+  margin: 1em 0;
+}
+/*---------------Our Story Page Styles END-------------------------*/

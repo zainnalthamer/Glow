@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Story</title>
+    <!--Adding icon-->
+    <link rel="icon" type="image/x-icon" href="./images/header/glow-icon.png" />
+
+    <!--css file link-->
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!--link to javascript-->
+    <script defer src="./script.js"></script>
+  </head>
+
+  <body onload="setUserName()">
+    <!--Notification banner starts-->
+    <div class="notification-banner">Coming Soon</div>
+    <!--notification banner ends-->
+
+    <!--Header section starts-->
+    <header>
+      <a href="#" class="logo">Glow</a>
+
+      <nav class="navbar">
+        <a href="./home.html">Home</a>
+        <a href="./products.html">Products</a>
+        <a href="./brands.html">Brands</a>
+        <a href="./help-center.html">Help Center</a>
+        <a href="./making-of-glow.html">Making of Glow</a>
+        <a href="./our-story.html">Our Story</a>
+      </nav>
+
+      <div class="registration-link" id="registration-link"></div>
+    </header>
+    <!--Header section ends-->
+
+    <!--our-story-header section starts-->
+    <section class="our-story-header page-header">
+      <div class="our-story-img"></div>
+      <h1 class="page-header-title">Our Story</h1>
+    </section>
+    <!--our-story-header section ends-->
+
+    <!--References starts-->
+    <div class="reference">
+      <a class="pink reference-link" href="./references.docx"
+        >Download a copy of Glow References</a
+      >
+    </div>
+    <!--References ends-->
+
+    <!--our-story-description sections start -->
+
+    <!--our-story-description first section start -->
+    <section class="our-story-description">
+      <div class="our-story-picture-left">
+        <img
+          src="./images/our-story/our-story-picture-1.jpg"
+          alt="work completed"
+        />
+      </div>
+      <div class="our-story-paragraph">
+        <p class="title">SUMMARY OF WORK COMPLETED</p>
+        <p class="sub-title">
+          The idea behind the project is to create aesthetic e-commerce website
+          that is suitable for a new business. A simple and meaningful name was
+          chosen for the website which clearly reflects the website impression.
+          Glow is a skin-care website that contains many brands and products.
+          For the theme, we used multiple pink shades to show the feminist side
+          of us.
+        </p>
+      </div>
+    </section>
+    <!--our-story-description first section ends -->
+
+    <!--our-story-description second section starts -->
+    <section class="our-story-description pink">
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          Firstly, in the home page, we put a picture that contains women with
+          different skin tones to represent that our products serve all women.
+          Secondly, we added some of our popular products and featured brand
+          names. Furthermore, some links were added to transform users to other
+          pages in addition to a form for customers to register their interest.
+          A page was dedicated to showcase the international brands glow offers,
+          and another page was created for support which can guide customers and
+          solve any doubts.
+        </p>
+      </div>
+
+      <div class="our-story-picture-right">
+        <img
+          src="./images/our-story/our-story-picture-2.jpg"
+          alt="web development and design"
+        />
+      </div>
+    </section>
+    <!--our-story-description second section ends -->
+
+    <!--our-story-description third section starts -->
+    <section class="our-story-description">
+      <div class="our-story-picture-left">
+        <img src="./images/our-story/our-story-picture-3.jpg" alt="team work" />
+      </div>
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          This page contains information regarding shipping, pricing, delivery,
+          and means of getting in touch with glow staff for additional help. The
+          website’s design, the critical reflection, and making of glow page
+          description were done collaboratively. As for the implementation, all
+          group members worked on making-of and our story. In addition, a page
+          was assigned to each member based on preference. Online and in-person
+          meetings were conducted in order to work together, track our progress,
+          and ensure that we are all on the same page.
+        </p>
+      </div>
+    </section>
+    <!--our-story-description third section ends -->
+
+    <!--our-story-description fourth section starts -->
+    <section class="our-story-description gray">
+      <div class="our-story-paragraph">
+        <p class="title">CHALLENGES FACED AND OVERCOMING THEM</p>
+        <p class="sub-title">
+          The designing phase went smoothly. Nevertheless, some challenges were
+          encountered while implementing the website. For instance, some pages'
+          layouts were not looking perfect in all screen sizes which is not
+          acceptable for a professional website. It was difficult for us to test
+          the final result of each page in different resolutions since we have
+          limited devices.
+        </p>
+      </div>
+      <div class="our-story-picture-right">
+        <img
+          src="./images/our-story/our-story-picture-4.jpg"
+          alt="error wallpaper"
+        />
+      </div>
+    </section>
+    <!--our-story-description forth section ends -->
+
+    <!--our-story-description fifth section starts -->
+    <section class="our-story-description">
+      <div class="our-story-picture-left">
+        <img src="./images/our-story/our-story-picture-5.png" alt="monitors" />
+      </div>
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          In order to solve this issue, we did some research and figure out that
+          it is possible to check how our website will look in different screen
+          sizes using the developer tools that are available in the web browser.
+          This can ensure that our website will look well for
+          desktop/laptop-devices. A minimal issue was faced while trying to link
+          the external JavaScript file to HTML pages.
+        </p>
+      </div>
+    </section>
+    <!--our-story-description fifth section ends -->
+
+    <!--our-story-description sixth section starts -->
+    <section class="our-story-description blue">
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          The script tag with src attribute pointing to the script’s file name
+          was initially added to the head section of each HTML page. However,
+          the script was not working. After reading through different resources,
+          we discovered that if script tag was added in the head section, then
+          it will be loaded before the HTML content causing this issue. To
+          overcome it, ‘defer’ attribute should be added to the script tag so
+          that it executes after loading HTML.
+        </p>
+      </div>
+      <div class="our-story-picture-right">
+        <img src="./images/our-story/our-story-picture-6.png" alt="error" />
+      </div>
+    </section>
+    <!--our-story-description sixth section ends -->
+
+    <!--our-story-description seventh section starts -->
+    <section class="our-story-description">
+      <div class="our-story-picture-left">
+        <img src="./images/our-story/our-story-picture-7.jpeg" alt="learning" />
+      </div>
+      <div class="our-story-paragraph">
+        <p class="title">WHAT WE LEARNED</p>
+        <p class="sub-title">
+          Through the development of our website using HTML, CSS, and
+          JavaScript, we were provided with an opportunity to learn new skills.
+          Besides learning new JavaScript, HTML, and CSS commands, we attained a
+          comprehensive understanding of their practical application within
+          real-world development scenarios. One of the most valuable and
+          precious lessons we learned was the significance of establishing a
+          solid HTML structure and implementing CSS styling.
+        </p>
+      </div>
+    </section>
+    <!--our-story-description seventh section ends -->
+
+    <!--our-story-description eighth section starts -->
+    <section class="our-story-description pink">
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          We ensured that our website was easily comprehensible to users by
+          appropriately labeling headings, paragraphs, lists, and images.
+          Regarding design, we acknowledged the importance of consistent
+          branding and a visually appealing layout. CSS allowed us to apply
+          styling rules consistently across all pages, resulting in a neat and
+          aesthetically pleasing appearance. We also discovered the power of CSS
+          selectors, which enabled us to target and customize specific elements.
+        </p>
+      </div>
+      <div class="our-story-picture-right">
+        <img src="./images/our-story/our-story-picture-8.jpeg" alt="css logo" />
+      </div>
+    </section>
+    <!--our-story-description eighth section ends -->
+
+    <!--our-story-description ninth section starts -->
+    <section class="our-story-description">
+      <div class="our-story-picture-left">
+        <img
+          src="./images/our-story/our-story-picture-9.jpeg"
+          alt="javascript"
+        />
+      </div>
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          As we learned more about JavaScript, we discovered new techniques that
+          helped us construct a dynamic website with numerous functionalities.
+          Through our continued exploration of the capabilities of the language,
+          we realized its potential to create interactive web experiences. We
+          encountered several challenges during the development phase.
+          Nevertheless, these problems demonstrated the value of thorough
+          testing and debugging. This allowed us to develop proficiency in
+          troubleshooting issues to guarantee a seamless user experience.
+        </p>
+      </div>
+    </section>
+    <!--our-story-description ninth section ends -->
+
+    <!--our-story-description tenth section starts -->
+    <section class="our-story-description pink">
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          Another important lesson we learned was that our project closely
+          reflected real-world web development practices. The process of
+          building a website from scratch requires lots of planning and
+          attention to detail. By experiencing the challenges and complexities
+          of this project, we gained a realistic perception of the demands and
+          expectations of web development in a professional environment.
+        </p>
+      </div>
+      <div class="our-story-picture-right">
+        <img src="./images/our-story/our-story-picture-10.jpg" alt="learning" />
+      </div>
+    </section>
+    <!--our-story-description tenth section ends -->
+
+    <!--our-story-description eleventh section starts -->
+    <section class="our-story-description">
+      <div class="our-story-picture-left">
+        <img
+          src="./images/our-story/our-story-picture-11.jpg"
+          alt="collaboration"
+        />
+      </div>
+      <div class="our-story-paragraph">
+        <p class="sub-title">
+          This project also helped us to enhance our teamwork and collaboration
+          skills. Dividing tasks within the team helped us tap into the
+          particular skills and knowledge of each member and finally enabled us
+          to create a cohesive final project. Our collaborative effort required
+          proper communication, coordination, and problem-solving skills. This
+          experience broadened our understanding of web development and improved
+          our ability to work as a team, preparing us for future projects that
+          require effective cooperative efforts.
+        </p>
+      </div>
+    </section>
+    <!--our-story-description eleventh section ends -->
+
+    <!--our-story--description sections end -->
+
+    <!--Back to top section starts-->
+    <section id="scroll-to-top">&uarr;</section>
+    <!--Back to top section ends-->
+
+    <!--Footer starts-->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="social">
+          <a href="#" class="logo">Glow</a>
+          <a href="https://www.instagram.com/accounts/login/" target="_blank"
+            ><img src="./images/header/instagram-logo.png" alt="instagram-logo"
+          /></a>
+          <a href="https://www.facebook.com" target="_blank"
+            ><img src="./images/header/facebook-logo.png" alt="facebook-logo"
+          /></a>
+          <a
+            href="https://twitter.com/i/flow/login?input_flow_data=%7B%22requested_variant%22%3A%22eyJsYW5nIjoiZW4ifQ%3D%3D%22%7D"
+            target="_blank"
+            ><img src="./images/header/twiter-logo.png" alt="twitter-logo"
+          /></a>
+        </div>
+        <nav class="navbar">
+          <a href="./home.html">Home</a>
+          <a href="./products.html">Products</a>
+          <a href="./brands.html">Brands</a>
+          <a href="./help-center.html">Help Center</a>
+          <a href="./making-of-glow.html">Making of Glow</a>
+          <a href="./our-story.html">Our Story</a>
+        </nav>
+      </div>
+      <p class="copyright">All rights reserved &copy; 2023</p>
+    </footer>
+    <!--Footer ends-->
+  </body>
+</html>
